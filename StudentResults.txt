@@ -1,0 +1,14 @@
+===== STUDENT RESULT PROCESSING SYSTEM =====
+
+-----------------------------
+Rank: 1
+Name: Kasturi
+Roll Number: 1
+Java Marks: 89
+DS Marks: 87
+COA Marks: 96
+Maths Marks: 54
+Python Marks: 85
+Total Marks: 411/500
+Percentage: 82.2%
+Grade: A
